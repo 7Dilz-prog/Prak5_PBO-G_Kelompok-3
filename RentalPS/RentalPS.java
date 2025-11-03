@@ -8,3 +8,4 @@ public abstract class RentalPS {
     abstract void tampilkanInfo();
 }
 
+
